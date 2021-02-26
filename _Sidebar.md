@@ -2,7 +2,7 @@
 * [Ideas & Concept](https://github.com/Djescho/ProjectTech/wiki/concept)
 * [Job Stories](https://github.com/Djescho/ProjectTech/wiki/jobstory)
 * [Requirements](https://github.com/Djescho/ProjectTech/wiki/requirements)
-* [Interface](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
+* [Interface](https://github.com/Djescho/ProjectTech/wiki/interface)
 * [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
 
 ## Configuration
