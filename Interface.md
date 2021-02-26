@@ -6,3 +6,7 @@ Op basis van mijn gekozen feature heb ik een eerste wireframe gemaakt. Belangrij
 ![Result page](https://github.com/Djescho/ProjectTech/blob/main/public/images/wiki/Zoekresultaten.png)
 ![Selected results page](https://github.com/Djescho/ProjectTech/blob/main/public/images/wiki/Geselecteerde%20zoekresultaten.png)
 ![Updated profile page](https://github.com/Djescho/ProjectTech/blob/main/public/images/wiki/Muziek%20toegevoegd.png)
+
+# Style
+Ik heb een kleine huisstijl gecreëerd om het bouwen van de webapp makkelijker te maken.
+![Styletile app](https://github.com/Djescho/ProjectTech/blob/main/public/images/wiki/STYLETILE.png)
