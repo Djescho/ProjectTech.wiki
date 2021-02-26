@@ -9,4 +9,4 @@ Op basis van mijn gekozen feature heb ik een eerste wireframe gemaakt. Belangrij
 
 # Style
 Ik heb een kleine huisstijl gecreëerd om het bouwen van de webapp makkelijker te maken.
-![Styletile app](https://github.com/Djescho/ProjectTech/blob/main/public/images/wiki/STYLETILE.png)
+![Styletile app](https://github.com/Djescho/ProjectTech/blob/main/public/images/wiki/SYTLETILE.png)
