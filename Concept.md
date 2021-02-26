@@ -10,4 +10,4 @@ De app gaat Music match heten en is gericht op mensen tussen 18 en 99 jaar die i
 
 ![Logo alleen tekst](https://github.com/Djescho/ProjectTech/blob/main/public/images/LOGOTXT.png)
 
-![Logo icoon](https://github.com/Djescho/ProjectTech/blob/main/public/images/LOGOTXT.png)
+![Logo icoon](https://github.com/Djescho/ProjectTech/blob/main/public/images/LOGOICON.png)
