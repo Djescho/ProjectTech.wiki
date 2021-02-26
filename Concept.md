@@ -4,7 +4,7 @@ Ik ga een web-app maken waarop gebruikers matchen op basis van hun muziek. Als g
 
 De app gaat Music match heten en is gericht op mensen tussen 18 en 99 jaar die iemand willen vinden op basis van hun muziek smaak.
 
-![Concept%2097f6d913e9a548e4b91d9e872882d8a2/LOGO.png](../public/images/LOGO.PNG)
+![Concept%2097f6d913e9a548e4b91d9e872882d8a2/LOGO.png](public/images/LOGO.PNG)
 
 ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c4df49b7-99f7-4602-915f-d3c1e0aa9dba/LOGONOTXT.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c4df49b7-99f7-4602-915f-d3c1e0aa9dba/LOGONOTXT.png)
 
