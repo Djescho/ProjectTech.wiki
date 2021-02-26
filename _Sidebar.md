@@ -1,6 +1,6 @@
 ## Concept
 * [Ideas & Concept](https://github.com/Djescho/ProjectTech/wiki/concept)
-* [Job Stories](https://github.com/cmda-bt/pt-course-20-21/wiki/story)
+* [Job Stories](https://github.com/Djescho/ProjectTech/wiki/jobstory)
 * [Requirements](https://github.com/cmda-bt/pt-course-20-21/wiki/requirements)
 * [Interface](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
 * [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
