@@ -4,10 +4,10 @@ Ik ga een web-app maken waarop gebruikers matchen op basis van hun muziek. Als g
 
 De app gaat Music match heten en is gericht op mensen tussen 18 en 99 jaar die iemand willen vinden op basis van hun muziek smaak.
 
-![Concept%2097f6d913e9a548e4b91d9e872882d8a2/LOGO.png](https://github.com/Djescho/ProjectTech/blob/main/public/images/LOGO.png)
+![Logo](https://github.com/Djescho/ProjectTech/blob/main/public/images/LOGO.png)
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c4df49b7-99f7-4602-915f-d3c1e0aa9dba/LOGONOTXT.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c4df49b7-99f7-4602-915f-d3c1e0aa9dba/LOGONOTXT.png)
+![Logo zonder tekst](https://github.com/Djescho/ProjectTech/blob/main/public/images/LOGONOTXT.png)
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1d1bedc2-f34e-475e-91d8-3fa2676d1cd3/LOGOTXT.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1d1bedc2-f34e-475e-91d8-3fa2676d1cd3/LOGOTXT.png)
+![Logo alleen tekst](https://github.com/Djescho/ProjectTech/blob/main/public/images/LOGOTXT.png)
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4378d8a8-b4b3-4851-8d55-8f59a0e45ee2/LOGOICON.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4378d8a8-b4b3-4851-8d55-8f59a0e45ee2/LOGOICON.png)
+![Logo icoon](https://github.com/Djescho/ProjectTech/blob/main/public/images/LOGOTXT.png)
