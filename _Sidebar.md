@@ -7,7 +7,7 @@
 
 ## Configuration
 * [Versie Controle en Licensing](https://github.com/Djescho/ProjectTech/wiki/howtogit)
-* [My Custom Text Editor](https://github.com/Djescho/ProjectTech/wiki/editor)
+* [Mijn Tekst Editor](https://github.com/Djescho/ProjectTech/wiki/Mijn-Tekst-Editor)
 * [Command Line](https://github.com/Djescho/ProjectTech/wiki/cliinterface)
 * [Coding standaarden](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
 * [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
