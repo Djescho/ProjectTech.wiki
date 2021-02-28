@@ -6,7 +6,7 @@
 * [JavaScript concepts](https://github.com/Djescho/ProjectTech/wiki/jssketch)
 
 ## Configuration
-* [Version Control and Licencing](https://github.com/Djescho/ProjectTech/wiki/howtogit)
+* [Version Control and Licensing](https://github.com/Djescho/ProjectTech/wiki/howtogit)
 * [Text Editor](https://github.com/Djescho/ProjectTech/wiki/editor)
 * [Command Line](https://github.com/Djescho/ProjectTech/wiki/cliinterface)
 * [Coding standards](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
