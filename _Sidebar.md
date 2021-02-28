@@ -3,7 +3,7 @@
 * [Job Stories](https://github.com/Djescho/ProjectTech/wiki/jobstories)
 * [Vereisten](https://github.com/Djescho/ProjectTech/wiki/requirements)
 * [Interface, Design en Styling](https://github.com/Djescho/ProjectTech/wiki/interface)
-* [Code Raamwerk](https://github.com/Djescho/ProjectTech/wiki/Code-plan-en-technische-schetsen)
+* [Codeplan](https://github.com/Djescho/ProjectTech/wiki/Code-plan-en-technische-schetsen)
 
 ## Configuration
 * [Versie Controle en Licensing](https://github.com/Djescho/ProjectTech/wiki/howtogit)
