@@ -10,4 +10,4 @@
 
 *When i want to be invisible on the app i want to be able to switch off my account (permenantly or temporarily) so i can avoid getting new matches.*
 
-Ik heb gekozen om de derde jobstory verder uit te werken naar een feature. Ik heb er voor gekozen om met de Spotify API aan de slag te gaan om gebruikers liedjes aan hun profiel toe te voegen.
+Ik heb gekozen om de derde jobstory verder uit te werken naar een feature. ![spotify logo](https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Fwww.soft32.com%2Fblog%2Fwp-content%2Fuploads%2F2016%2F08%2Fspotify_logo.png&f=1&nofb=1)]Ik heb er voor gekozen om met de Spotify API aan de slag te gaan om gebruikers liedjes aan hun profiel toe te voegen.
