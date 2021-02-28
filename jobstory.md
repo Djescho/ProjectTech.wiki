@@ -1,4 +1,4 @@
-Op basis van mijn bedachte concept heb ik een aantal jobsies opgesteld om te gaan kijken welke feature ik wil gaan uitwerken. De jobstories staan hieronder:
+**Op basis van mijn bedachte concept heb ik een aantal jobsies opgesteld om te gaan kijken welke feature ik wil gaan uitwerken. De jobstories staan hieronder:**
 
 *When i like certain songs i want to be able to match with people of the same intrest so i can have a feeling they like my music*
 
@@ -9,3 +9,5 @@ Op basis van mijn bedachte concept heb ik een aantal jobsies opgesteld om te gaa
 *When i have a match i want to be able to interact in chat with my matches so i can get to know them better.*
 
 *When i want to be invisible on the app i want to be able to switch off my account (permenantly or temporarily) so i can avoid getting new matches.*
+
+Ik heb gekozen om de tweede jobstorie verder uit te werken naar een feature.
