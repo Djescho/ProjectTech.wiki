@@ -21,3 +21,6 @@
 * [Feedback](https://github.com/cmda-bt/pt-course-20-21/wiki/feedback)
 * [Progress](https://github.com/cmda-bt/pt-course-20-21/wiki/progress)
 * [Resources](https://github.com/cmda-bt/pt-course-20-21/wiki/resources)
+
+## Onderzoek naar...
+* [Progressive Enhancement](https://github.com/cmda-bt/pt-course-20-21/wiki/resources)
