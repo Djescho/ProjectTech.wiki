@@ -1,6 +1,6 @@
 ## Concept
 * [Ideeën en Concepten](https://github.com/Djescho/ProjectTech/wiki/concept)
-* [Job Stories](https://github.com/Djescho/ProjectTech/wiki/jobstory)
+* [Job Stories](https://github.com/Djescho/ProjectTech/wiki/jobstories)
 * [Vereisten](https://github.com/Djescho/ProjectTech/wiki/requirements)
 * [Interface, Design en Styling](https://github.com/Djescho/ProjectTech/wiki/interface)
 * [JavaScript concepten](https://github.com/Djescho/ProjectTech/wiki/jssketch)
