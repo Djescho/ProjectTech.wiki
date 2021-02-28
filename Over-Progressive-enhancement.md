@@ -6,3 +6,7 @@ Wat ik hier probeer te zeggen is dat de button in zijn eentje prima werkt, maar 
 ### Bronnen
 
 * Progressive Enhancement - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2020, 15 september). MDN Web docs (Mozilla). https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
+
+* Sylvia Maguina. (2016, 26 februari). Progressive Enhancement v.s. Graceful Degradation. YouTube. https://www.youtube.com/watch?v=zhAn2fl0_A8
+
+* Tse, T. (2017, 15 februari). What is Progressive Enhancement and Why Should You Care? Shopify. https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care
