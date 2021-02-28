@@ -23,4 +23,4 @@
 * [Resources](https://github.com/cmda-bt/pt-course-20-21/wiki/resources)
 
 ## Onderzoek naar...
-* [Progressive Enhancement](https://github.com/cmda-bt/pt-course-20-21/wiki/resources)
+* [Progressive Enhancement](https://github.com/Djescho/ProjectTech/wiki/Over-Progressive-enhancement)
