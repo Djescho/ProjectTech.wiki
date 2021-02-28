@@ -4,10 +4,10 @@
 
 *When i pass someone with the same music in his or her playlist i want to match with that person so i can talk to them while knowing we like the same music.*
 
-*When im creating a playlist i want to add songs from my favourite streaming platform so i can get new matches based on my playlist.*
+***When im creating a playlist i want to add songs from my favourite streaming platform so i can get new matches based on my playlist.***
 
 *When i have a match i want to be able to interact in chat with my matches so i can get to know them better.*
 
 *When i want to be invisible on the app i want to be able to switch off my account (permenantly or temporarily) so i can avoid getting new matches.*
 
-Ik heb gekozen om de tweede jobstorie verder uit te werken naar een feature.
+Ik heb gekozen om de derde jobstory verder uit te werken naar een feature. Ik heb er voor gekozen om met de Spotify API aan de slag te gaan om gebruikers liedjes aan hun profiel toe te voegen.
