@@ -24,3 +24,4 @@
 
 ## Onderzoek naar...
 * [Progressive Enhancement](https://github.com/Djescho/ProjectTech/wiki/Over-Progressive-enhancement)
+* [Context en Scope](https://github.com/Djescho/ProjectTech/wiki/context-en-scope)
