@@ -25,3 +25,4 @@
 ## Onderzoek naar...
 * [Progressive Enhancement](https://github.com/Djescho/ProjectTech/wiki/Over-Progressive-enhancement)
 * [Context en Scope](https://github.com/Djescho/ProjectTech/wiki/context-en-scope)
+* [Hoisting en Closures](https://github.com/Djescho/ProjectTech/wiki/hoisting-en-closures)
