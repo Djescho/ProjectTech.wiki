@@ -1,0 +1,5 @@
+#Cabin check
+Vroeger wilde ik altijd Steward worden. De glamour, dé glimlach, "koffie/thee?" en de o zo door mij beaamde veiligheid demo. Wat een show.
+Wat ik vroeger nooit begreep is waarom ze daarna altijd nog even kwamen kijken voor dat we de lucht in gingen. Dat we onze riemen vast moesten doen oké, maar kon dat raampje open en mijn tafeltje naar benenden nou echt zo veel kwaat? Well, it does, daar ben ik inmiddels achter gekomen. De hele waarom is niet zo interessant, maar kort gezegd doen ze een cabine check om de cabine helemaal veilig, netjes, en schoon te maken voordat ze de lucht in gaan. Hoisting is één van die stewards binnen javascript. Zodra een javascript ingelezen wordt door een computer, zorgt botsing er voor dat alle ongedefinieerde v
+### Bronnen
+* GeeksforGeeks. (2020, 8 januari). JavaScript | Hoisting. https://www.geeksforgeeks.org/javascript-hoisting/
