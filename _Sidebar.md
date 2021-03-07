@@ -22,7 +22,11 @@
 * [Progress](https://github.com/cmda-bt/pt-course-20-21/wiki/progress)
 * [Resources](https://github.com/cmda-bt/pt-course-20-21/wiki/resources)
 
-## Onderzoek naar...
-* [Progressive Enhancement](https://github.com/Djescho/ProjectTech/wiki/Over-Progressive-enhancement)
+## Front-end Onderzoek
+* [Frond-end: Progressive Enhancement](https://github.com/Djescho/ProjectTech/wiki/Over-Progressive-enhancement)
 * [Context en Scope](https://github.com/Djescho/ProjectTech/wiki/context-en-scope)
 * [Hoisting en Closures](https://github.com/Djescho/ProjectTech/wiki/hoisting-en-closures)
+* [Front-end: Context](https://github.com/Djescho/ProjectTech/wiki/context)
+* [Front-end: Scope](https://github.com/Djescho/ProjectTech/wiki/scope)
+* [Front-end: Hoisting](https://github.com/Djescho/ProjectTech/wiki/hoisting)
+* [Frond-end: Closures](https://github.com/Djescho/ProjectTech/wiki/closures)
