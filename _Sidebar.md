@@ -24,9 +24,5 @@
 
 ## Front-end Onderzoek
 * [Frond-end: Progressive Enhancement](https://github.com/Djescho/ProjectTech/wiki/Over-Progressive-enhancement)
-* [Context en Scope](https://github.com/Djescho/ProjectTech/wiki/context-en-scope)
-* [Hoisting en Closures](https://github.com/Djescho/ProjectTech/wiki/hoisting-en-closures)
-* [Front-end: Context](https://github.com/Djescho/ProjectTech/wiki/context)
-* [Front-end: Scope](https://github.com/Djescho/ProjectTech/wiki/scope)
-* [Front-end: Hoisting](https://github.com/Djescho/ProjectTech/wiki/hoisting)
-* [Frond-end: Closures](https://github.com/Djescho/ProjectTech/wiki/closures)
+* [Front-end: Context en Scope](https://github.com/Djescho/ProjectTech/wiki/context-en-scope)
+* [Front-end: Hoisting en Closures](https://github.com/Djescho/ProjectTech/wiki/hoisting-en-closures)
