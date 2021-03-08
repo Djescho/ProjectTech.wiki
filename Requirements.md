@@ -10,3 +10,4 @@ Om deze feature werkende te kunnen maken ga ik gebruik maken van de Spotify API.
 (**extra**)
 * Playlist dynamisch aanpassen
 * Playlist importeren vanuit spotify
+ In dit document moeten nog de volgende onderdelen komen: een nieuwe jobstory (+sidestory). Uitleg per stap in de feature. AFBEELDINGEN!!!
