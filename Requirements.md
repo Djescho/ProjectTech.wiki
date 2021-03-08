@@ -19,6 +19,8 @@ Als je op basis van andere muziek wilt matchen moet je ook muziek uit je profiel
 
 Om deze functies waar te maken is het belangrijk om stap voor stap uit te schrijven wat er gaat gebeuren. Wat hierboven staat is een globale lijn waar ik in het codeplan een gedetailleerd stappen plan van ga maken.
 
+![spotify banner](https://github.com/Djescho/ProjectTech/blob/main/public/images/wiki/SpotifyBanner.png)
+
 ## Aanpassing
 Ik ben in week 3 er achter gekomen dat mijn eerste jobsporie net iets te ingewikkeld was dus ik heb een nieuwe gekozen. Hier onder is hij nog mails voor herhaling:
 
