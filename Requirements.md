@@ -46,4 +46,6 @@ Weer deze feature? Ja, maar nee. Ik wil proberen de feature middels clientside j
 3. lijst word opgeslagen bij het profiel
 
 ### BONUS
-Na in week 4 flink wat bijles te hebben gehad heb besloten de spotify API nog een kans te geven. Deze feature bouw ik naast het project en als het werkt (en als er tijd voor is), wil ik deze ook in musicmatch implementeren. Meer informatie over hoe deze feature werkt vind je in het codeplan. AFBEELDINGEN!!!
+Na in week 4 flink wat bijles te hebben gehad heb besloten de spotify API nog een kans te geven. Deze feature bouw ik naast het project en als het werkt (en als er tijd voor is), wil ik deze ook in musicmatch implementeren. Meer informatie over hoe deze feature werkt vind je in het codeplan.
+
+![Spotify API code](https://github.com/Djescho/ProjectTech/blob/main/public/images/wiki/spotiapibanner.png)
