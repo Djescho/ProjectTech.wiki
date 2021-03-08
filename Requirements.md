@@ -24,7 +24,7 @@ Om deze functies waar te maken is het belangrijk om stap voor stap uit te schrij
 ## Aanpassing
 Ik ben in week 3 er achter gekomen dat mijn eerste jobsporie net iets te ingewikkeld was dus ik heb een nieuwe gekozen. Hier onder is hij nog mails voor herhaling:
 
-**When I want to change my profile, I want to be able to easily change my traits and add music, so my profile is always up to date.**
+**_When I want to change my profile, I want to be able to easily change my traits and add music, so my profile is always up to date._**
 
 Een nieuwe jobstory beukend ook een nieuwe set vereiste om de feature te laten werken. Deze vind je hieronder:
 * **Profiel aanpassen**
