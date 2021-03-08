@@ -1,4 +1,4 @@
-# Keuze
+# Keuzes
 De vraag is natuurlijk, ga ik een complete matching app maken als (zeer)beginner? Nee zeker niet. Voor het eerste deel van de opdracht werk ik individueel. Hierbij moet ik een feature uitwerken waar ik op beoordeeld wordt. Nu is de vraag: wat ga ik nu maken. Een matchapp op basis van muziek is vrij breed dus ik ben steeds kleiner en kleiner gaan denken. Op basis van mijn bedachte concept heb ik nu een aantal jobstorsies uitgewerkt:
 
 *When i like certain songs i want to be able to match with people of the same intrest so i can have a feeling they like my music*
