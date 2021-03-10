@@ -27,8 +27,18 @@ Het is tijd om van idee naar code te gaan, en dat is niet makkelijk. Voor mijn j
 ![](https://github.com/Djescho/ProjectTech/blob/main/public/images/wiki/htmlsketch/Zoek%20naar%20muziek%20–%201.png)
 ![](https://github.com/Djescho/ProjectTech/blob/main/public/images/wiki/htmlsketch/Zoek%20naar%20muziek%20–%202.png)
 
+## Aanpassingen
+Bij een nieuwe jobsporie hoort ook een nieuwe interface. Deze staat in het hoofdstuk hiervoor. De HTML schets voor deze versie is hieronder te vinden:
+
+![html schets van ontwerp](https://github.com/Djescho/ProjectTech/blob/main/public/images/wiki/htmlsketch2.png)
+
+## CSS 'schets'
+Om alle kleuren, knopgrote en fonts duidelijk te maken heb ik een styletile gemaakt voor mijn ontwerp. Deze is hieronder te vinden.
+
+![Styletile van ontwerp webapplicatie](https://github.com/Djescho/ProjectTech/blob/main/public/images/wiki/SYTLETILE.png)
 
 ## JS Sketch
-Nu komt het echte werk; de Jascript sketch. Hierin ga
-- nog leeg -
+Nu komt het echte werk; de Jascript sketch. Hierin ga zonder code uitschrijven wat mijn feature moet gaan doen. Om dit duidelijk te maken heb ik een kleine infographic gemaakt die hieronder te zien is:
+
+![javascript concept infographic](https://github.com/Djescho/ProjectTech/blob/main/public/images/wiki/jsconcept.png)
 
