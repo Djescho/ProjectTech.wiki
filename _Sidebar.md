@@ -9,7 +9,7 @@
 * [Git strategie | versie beheer](https://github.com/Djescho/ProjectTech/wiki/howtogit)
 * [Mijn Tekst Editor](https://github.com/Djescho/ProjectTech/wiki/Mijn-Tekst-Editor)
 * [Command Line](https://github.com/Djescho/ProjectTech/wiki/The-command-line)
-* [Coding standaarden](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
+* [Coding standaarden](https://github.com/Djescho/ProjectTech/wiki/Codeer-standaarden)
 * [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
 * [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
 ## Server-side
