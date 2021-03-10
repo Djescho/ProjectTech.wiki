@@ -16,9 +16,6 @@
 * [Templating engine](https://github.com/Djescho/ProjectTech/wiki/templating)
 * [Database structure](https://github.com/cmda-bt/pt-course-20-21/wiki/database)
 
-## Meta 
-* [Feedback](https://github.com/cmda-bt/pt-course-20-21/wiki/feedback)
-
 ## Front-end Onderzoek
 * [Frond-end: Progressive Enhancement](https://github.com/Djescho/ProjectTech/wiki/Over-Progressive-enhancement)
 * [Front-end: Context en Scope](https://github.com/Djescho/ProjectTech/wiki/context-en-scope)
