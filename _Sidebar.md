@@ -14,7 +14,7 @@
 * [Deployment](https://github.com/Djescho/ProjectTech/wiki/Lets-get-live)
 ## Server-side
 * [Templating engine](https://github.com/Djescho/ProjectTech/wiki/templating)
-* [Database structure](https://github.com/cmda-bt/pt-course-20-21/wiki/database)
+* [Database structure](https://github.com/Djescho/ProjectTech/wiki/Database)
 
 ## Front-end Onderzoek
 * [Frond-end: Progressive Enhancement](https://github.com/Djescho/ProjectTech/wiki/Over-Progressive-enhancement)
