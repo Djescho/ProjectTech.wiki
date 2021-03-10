@@ -7,3 +7,5 @@ In deze wiki neem ik jullie mee door mijn ervaring met al deze nieuwe kennis. St
 
 **Enjoy.**
 ### Djescho
+
+ps: gebruik aub de navigatie balk en niet de losse pagina's om te navigeren
