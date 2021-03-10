@@ -4,7 +4,7 @@ Toen ik begon met coderen in Brackets moesten we de plugin 'beautify' installere
 ## Nog meer mooi
 Es lint is niet de enige Linter op de markt. De grootste rede dat ik hem koos was omdat het moest, en het mijn eerste optie was. Ik heb in week 4 hulp gekregen van een student en die zei dat hij geen Linter gebruikt als er al een plugin als prettier is geïnstalleerd. 
 
-![screenshot uit vscode](https://github.com/Djescho/ProjectTech/tree/main/public/images/wiki/linter.png)
+![screenshot uit vscode](https://github.com/Djescho/ProjectTech/blob/main/public/images/wiki/linter.png)
 
 ### Mijn ervaring
 Voor mijn Linter heb ik EsLint gekozen en ik krijg het maar niet lekker aan de praat. Misschien heb ik het incorrect geinstaleered, maar hij doet z'n werk niet (of ik kom er niet achter hoe het wel moet). Voordat ik Eslint installeerde deed Prettier naar mijn idee al het werk al, maar toen de Linter er bij kwam deed niks het meer kwa formatting. Gelukkig heb ik de Linter pas laat in het project geïnstalleerd dus het leverde niet te veel problemen op.
