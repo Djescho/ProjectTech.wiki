@@ -23,6 +23,8 @@ npm innit
 
 Dit creëert alle benodigde bestanden, zoals een package.json bestand, om aan je applicatie te beginnen.
 
+![afbeelding van commandline](https://github.com/Djescho/ProjectTech/blob/main/public/images/wiki/cli.png)
+
 ## Terminal navigatie 
 Hierboven vergeleek ik de terminal al met de Finder op je MacBook, sterker nog De terminal IS de Finder in je MacBook. Ook hier kunnen we naar mappen navigeren, bestanden maken/verwijderen, bestanden hernomen etc. Het ziet er alleen iets anders uit. Hieronder heb ik een aantal commando's neergezet die de basis leggen van het navigeren binnen de terminal:
 
