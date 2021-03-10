@@ -8,7 +8,7 @@
 ## Configuration
 * [Git strategie | versie beheer](https://github.com/Djescho/ProjectTech/wiki/howtogit)
 * [Mijn Tekst Editor](https://github.com/Djescho/ProjectTech/wiki/Mijn-Tekst-Editor)
-* [Command Line](https://github.com/Djescho/ProjectTech/wiki/cliinterface)
+* [Command Line](https://github.com/Djescho/ProjectTech/wiki/The-command-line)
 * [Coding standaarden](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
 * [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
 * [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
@@ -19,8 +19,6 @@
 
 ## Meta 
 * [Feedback](https://github.com/cmda-bt/pt-course-20-21/wiki/feedback)
-* [Progress](https://github.com/cmda-bt/pt-course-20-21/wiki/progress)
-* [Resources](https://github.com/cmda-bt/pt-course-20-21/wiki/resources)
 
 ## Front-end Onderzoek
 * [Frond-end: Progressive Enhancement](https://github.com/Djescho/ProjectTech/wiki/Over-Progressive-enhancement)
