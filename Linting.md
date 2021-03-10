@@ -13,4 +13,3 @@ Voor mijn Linter heb ik EsLint gekozen en ik krijg het maar niet lekker aan de p
 * T. (2020, 23 september). What Is a Linter? Here’s a Definition and Quick-Start Guide. AI-driven E2E automation with code-like flexibility for your most resilient tests. https://www.testim.io/blog/what-is-a-linter-heres-a-definition-and-quick-start-guide/
 * The Coding Train. (2018, 13 maart). Linting with ESLint. YouTube. https://www.youtube.com/watch?v=clzTwZgMlqE
 * Wes Bos. (2019, 12 maart). ESLint + Prettier + VS Code — The Perfect Setup. YouTube. https://www.youtube.com/watch?v=lHAeK8t94as
-*
