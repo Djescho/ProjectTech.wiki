@@ -11,7 +11,7 @@
 * [Command Line](https://github.com/Djescho/ProjectTech/wiki/The-command-line)
 * [Coding standaarden](https://github.com/Djescho/ProjectTech/wiki/Codeer-standaarden)
 * [Linters](https://github.com/Djescho/ProjectTech/wiki/Linting)
-* [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
+* [Deployment](https://github.com/Djescho/ProjectTech/wiki/Lets-get-live)
 ## Server-side
 * [Templating engine](https://github.com/Djescho/ProjectTech/wiki/templating)
 * [Database structure](https://github.com/cmda-bt/pt-course-20-21/wiki/database)
