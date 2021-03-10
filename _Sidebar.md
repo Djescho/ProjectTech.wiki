@@ -6,7 +6,7 @@
 * [Codeplan](https://github.com/Djescho/ProjectTech/wiki/Code-plan-en-technische-schetsen)
 
 ## Configuration
-* [Versie Controle en Licensing](https://github.com/Djescho/ProjectTech/wiki/howtogit)
+* [Git strategie | versie beheer](https://github.com/Djescho/ProjectTech/wiki/howtogit)
 * [Mijn Tekst Editor](https://github.com/Djescho/ProjectTech/wiki/Mijn-Tekst-Editor)
 * [Command Line](https://github.com/Djescho/ProjectTech/wiki/cliinterface)
 * [Coding standaarden](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
