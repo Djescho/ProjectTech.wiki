@@ -1,8 +1,33 @@
 # Nog meer mooie code
-Toen ik begon met coderen in Brackets moesten we de plugin 'beautify' installeren, en wow! Het maakte mijn code gewoon netjes. Linters doen het zelfde, maar dan net even ietsjes anders. Linters zijn stukjes code die jouw geschreven code controleert op fouten en alles visueel netjes ordent en neer zet. Hier een spatie weg, daar dubbele aanhalingstekens vervangen met enkele, de Linter kan het allemaal. Ik heb voor ESlint gekozen. In combinatie met de formatter Prettier is het idee dat bij opslaan je code gestyled wordt en de Linter de code gaat controleren.
+Toen ik begon met coderen in Brackets moesten we de plugin 'beautify' installeren, en wow! Het maakte mijn code gewoon netjes. Linters doen het zelfde, maar dan net even ietsjes anders. Linters zijn stukjes code die jouw geschreven code controleert op fouten en alles visueel netjes ordent en neer zet. Hier een spatie weg, daar dubbele aanhalingstekens vervangen met enkele, de Linter kan het allemaal. Ik heb voor ESLint gekozen. In combinatie met de formatter Prettier is het idee dat bij opslaan je code gestyled wordt en de Linter de code gaat controleren.
 
-## Nog meer mooi
-Es lint is niet de enige Linter op de markt. De grootste rede dat ik hem koos was omdat het moest, en het mijn eerste optie was. Ik heb in week 4 hulp gekregen van een student en die zei dat hij geen Linter gebruikt als er al een plugin als prettier is geïnstalleerd. 
+## Linters vs formatters
+Om goed te begrijpen wat linters zijn is het belangrijk om het onderscheidt tussen linters en formatters te begrijpen. Formatter zorgen voor mooie code. Met plugins zoals de hierboven genoemde beautify of prettier kan je er voor zorgen dat je code er overal hetzelfde uit ziet. Formatters corrigeren ook code die niet net staat geschreven, maar geeft geen error als er iets mis is met de code zelf. Linters daarentegen doen dit wel. Zij checken je code ook op syntactische fouten en geven vaak ook de mogelijkheid deze aan te passen. Hieronder heb ik een voorbeeld van hoe dit werkt.
+
+**Formatters zorgen dat het er mooi uit ziet**
+```
+funcion hiThere () 
+{
+	console.log("hey you!"  )
+}
+hi There()
+```
+
+```
+funcion hiThere() {
+  console.log("hey you!")
+}
+hi There()
+``` 
+
+**Een linter lost syntactische errors op waarvan je code kan vast lopen. Ook geven ze foutmeldingen aan als de linter niet weet hoe die iets moet oplossen.**
+```jsx
+function hiThere() {
+  console.log("hey you!")
+}
+hiThere()
+``` 
+
 
 ![screenshot uit vscode](https://github.com/Djescho/ProjectTech/blob/main/public/images/wiki/linter.png)
 
