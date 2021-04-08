@@ -14,3 +14,4 @@ Voor mijn Linter heb ik EsLint gekozen en ik krijg het maar niet lekker aan de p
 * The Coding Train. (2018, 13 maart). Linting with ESLint. YouTube. https://www.youtube.com/watch?v=clzTwZgMlqE
 * Wes Bos. (2019, 12 maart). ESLint + Prettier + VS Code — The Perfect Setup. YouTube. https://www.youtube.com/watch?v=lHAeK8t94as
 * Command Line Interface. (z.d.). ESLint - Pluggable JavaScript Linter. Geraadpleegd op 8 april 2021, van https://eslint.org/docs/user-guide/command-line-interface
+* Getting started · stylelint. (z.d.). Stylelint. Geraadpleegd op 8 april 2021, van https://stylelint.io/user-guide/get-started
