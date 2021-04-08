@@ -20,7 +20,7 @@ funcion hiThere() {
 hi There()
 ``` 
 
-**Een linter lost syntactische errors op waarvan je code kan vast lopen. Ook geven ze foutmeldingen aan als de linter niet weet hoe die iets moet oplossen.**
+**Een linter lost syntactische errors op waarvan je code kan vast lopen. Ook geven ze aan als de linter niet weet hoe die iets moet oplossen.**
 ```jsx
 function hiThere() {
   console.log("hey you!")
@@ -48,7 +48,7 @@ Voor stylelint gebruik ik het volgende commando
 npx zorgt er voor dat je direct eslint als keyword kan gebruiken in plaats van de hele path moet uit schrijven. 
 
 Voor mijn CSS heb ik stylelint geïnstalleerd. Hoewel deze linter niet je code kan fixen, geeft het wel errors als je css niet netjes gebruikt (zoals ik). Wat ik er zo tof aan vind is dat het ook direct tips geeft over hoe je het kan aanpassen.
-Als laatst heb ik ook nog prettier geïnstalleerd. Dit was eigenlijk mijn eerste formatter die ik als vscode plugin heb gedownload. Momenteel gebruik ik hem vooral voor het formatteren van HTML bestanden.
+Als laatst heb ik ook nog prettier geïnstalleerd. Dit was eigenlijk mijn eerste formatter die ik als VScode plugin heb gedownload. Momenteel gebruik ik hem vooral voor het formatteren van HTML bestanden.
 
 ## Bronnen
 * T. (2020, 23 september). What Is a Linter? Here’s a Definition and Quick-Start Guide. AI-driven E2E automation with code-like flexibility for your most resilient tests. https://www.testim.io/blog/what-is-a-linter-heres-a-definition-and-quick-start-guide/
