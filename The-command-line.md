@@ -39,7 +39,13 @@ cp + bestandsnaam + maak een kopie
 ```
 
 ### Mijn ervaring met de terminal
-Ik had vrij snel door hoe de terminal werkte dus er aan wennen was niet heel erg moeilijk. Wel is het ontzettend irritant dat je geen tekst regels kan selecteren om grote stukken tekst in een keer te verwijderen. Wat ik wel gaaf vind aan de terminal is dat je precies ziet wat je computer aan het doen is als die een pakketje download of installeert. Ik heb met wat ingebouwde thema/s rondgespeeld, maar de default vind ik het prettigst.
+Ik had vrij snel door hoe de terminal werkte dus er aan wennen was niet heel erg moeilijk. Wel is het ontzettend irritant dat je geen tekst regels kan selecteren om grote stukken tekst in een keer te verwijderen. Wat ik wel gaaf vind aan de terminal is dat je precies ziet wat je computer aan het doen is als die een pakketje download of installeert. Ik heb met wat ingebouwde thema/s rondgespeeld, maar het uiteindelijk mijn eigen gemaakt "Dark Glass". Ook ben ik nog aan de slag gegaan met custom aliases. Ik heb het commando ls -a omgezet tos lsa in een alias. Dit is veel sneller en is gemakkelijk in te stellen door het volgende commando in je terminal in te voeren:
+
+`alias lsa='ls -a'`
+
+<img width="503" alt="Schermafbeelding 2021-04-08 om 16 43 25" src="https://user-images.githubusercontent.com/70486952/114046997-9dc7f180-9889-11eb-91e8-fd314e7e89b3.png">
+
+Ik heb ook nog geprobeerd een custom thema van GitHub te installeren maar dit is nog niet gelukt. Ergens bij het installeren van pip ging het fout. De 'statusbar powertool' die via pip geïnstalleerd moet worden, zorgt er voor dat je dingen als branch status in je terminal promt kan zien.
 Sinds ik er in week 3 achter kwam dat de terminal ook beschikbaar is in VS code ben ik daarop overgestapt.
 
 ## Bronnen
