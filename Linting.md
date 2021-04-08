@@ -28,13 +28,27 @@ function hiThere() {
 hiThere()
 ``` 
 <img width="1123" alt="Schermafbeelding 2021-04-09 om 00 53 25" src="https://user-images.githubusercontent.com/70486952/114106343-d8a04880-98ce-11eb-90b5-937bbeb7ee33.png">
+eslint
 <img width="1140" alt="Schermafbeelding 2021-04-09 om 00 54 15" src="https://user-images.githubusercontent.com/70486952/114106349-da6a0c00-98ce-11eb-85b5-8d8cca03471b.png">
+stylelint
 
 ### Mijn keuze
-Voor mijn Linter heb ik EsLint gekozen. Het was even puzzelen om er achter te komen hoe het nou werkt, maar het is gelukt. ESLint geeft mij errors in de terminal die me helpen problemen op te lossen. Dit kan bijvoorbeeld een ongedeclareerde variabele zijn. De linter checkt onderandere ook of er geen dubbele quotes worden gebruikt en of er semicolons worden gebruikt. Pagina's linten doe je met het commando % '''
+Voor mijn Linter heb ik EsLint gekozen. Het was even puzzelen om er achter te komen hoe het nou werkt, maar het is gelukt. ESLint geeft mij errors in de terminal die me helpen problemen op te lossen. Dit kan bijvoorbeeld een ongedeclareerde variabele zijn. De linter checkt onderandere ook of er geen dubbele quotes worden gebruikt en of er semicolons worden gebruikt. Pagina's linten doe je met het volgende commando
+
+```
 npx eslint [file path] --fix
-'''  
-npx zorgt er voor dat je direct eslint als keyword kan gebruiken in plaats van de hele path moet uit schrijven. Voor mijn CSS heb ik stylelint geïnstalleerd. Hoewel deze linter niet je code kan fixen, geeft het wel errors als je css niet netjes gebruikt (zoals ik). Wat ik er zo tof aan vind is dat het ook direct tips geeft over hoe je het kan aanpassen.
+``` 
+
+Voor stylelint gebruik ik het volgende commando
+
+```
+ npx stylelint "**/*.css"
+```
+
+npx zorgt er voor dat je direct eslint als keyword kan gebruiken in plaats van de hele path moet uit schrijven. 
+
+Voor mijn CSS heb ik stylelint geïnstalleerd. Hoewel deze linter niet je code kan fixen, geeft het wel errors als je css niet netjes gebruikt (zoals ik). Wat ik er zo tof aan vind is dat het ook direct tips geeft over hoe je het kan aanpassen.
+Als laatst heb ik ook nog prettier geïnstalleerd. Dit was eigenlijk mijn eerste formatter die ik als vscode plugin heb gedownload. Momenteel gebruik ik hem vooral voor het formatteren van HTML bestanden.
 
 ## Bronnen
 * T. (2020, 23 september). What Is a Linter? Here’s a Definition and Quick-Start Guide. AI-driven E2E automation with code-like flexibility for your most resilient tests. https://www.testim.io/blog/what-is-a-linter-heres-a-definition-and-quick-start-guide/
