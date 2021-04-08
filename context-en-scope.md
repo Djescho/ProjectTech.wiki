@@ -1,3 +1,4 @@
+## 360 No-scope is geen goed idee
 De scope van een variable heeft te maken met de plek waarop ze in de code staan. Er zijn twee soorten scopen waar variabele kunnen staan, maar om dat goed te begrijpen moeten we eerst even kijken naar de variabele zelf. 
 De meeste van ons leren met Javascript om het keyword 'var' te gebruiker om aan te geven dat je een variabele wilt declareren. Dit gebruiken we nu niet meer omdat 'var' een hele gekke eigenschap heeft:
 
@@ -17,7 +18,7 @@ whatsNew()
 //console: ik vervang de var
 ```
 
-Constante
+### Constante
 
 ```
 const nieuw = 'mij kan je niet aanpasssen'
@@ -74,8 +75,9 @@ setVar()
 //console: error oud bestaat niet
 ```
 
-Waarom hebben ze dan niet gewoon de eigenschap van var aangepast? Omdat anders miljoenen sites zouten crashen. Ook al heeft het 'var' keyword een bug, miljoenen websites zijn om die bug heen gebouwd. Het updaten van het 'var' keyword zou er voor zorgen dat al die frameworks in zouden storten omdat er opeens wel error komt als je 'var' buiten zijn scope probeert te declareren.
+Waarom hebben ze dan niet gewoon de eigenschap van 'var' aangepast? Omdat anders miljoenen sites zouten crashen. Ook al heeft het 'var' keyword een bug, miljoenen websites zijn om die bug heen gebouwd. Het updaten van het 'var' keyword zou er voor zorgen dat al die frameworks in zouden storten omdat er opeens wel error komt als je 'var' buiten zijn scope probeert te declareren.
 
+## This, is about Context
 Van Variabele scopes gaan we nog even langs Javascript context. De context binnen je Javascript code is **altijd** de waarde van het 'this' keyword. Met dit keyword vraag je het object op van het huidige stukje code waar je in zit. Als je een 'this' global aan roept, krijg je dan ook het window object van de browser terug. Als we kijken naar de functionaliteit binnen methods dan geeft 'this' je de mogelijkheid objecten binnen hun eigen object aan te passen en uit te lezen. Met het voorbeeld hieronder maken we samen met het 'this' keyword een nieuw object aan.  
 
 ```
